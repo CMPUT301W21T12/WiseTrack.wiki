@@ -1,8 +1,8 @@
 | Priority | USER ID | Story | Rationale | Estimated Story Points | Status |
 | -------- |:-------:| -----:|---------- |:----------------------:| ------:|
-| col 3 is | right-al| $1600 |           |                        |        |
-| col 3 is | right-al| $1600 |           |                        |        |
-| col 3 is | right-al| $1600 |           |                        |        |
-| col 3 is | right-al| $1600 |           |                        |        |
+| 1 | 0.0| $1600 |           |                        |        |
+| 2 | 0.1| $1600 |           |                        |        |
+| 3 | 0.2| $1600 |           |                        |        |
+| 4 |0.3 | $1600 |           |                        |        |
 
 4. ...
