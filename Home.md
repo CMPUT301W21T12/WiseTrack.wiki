@@ -2,7 +2,8 @@ Welcome to the FAANG-GANG wiki!
 
 
 With the members:
-
+|Member|@|
+|----|----|
 |Ava| [@ava-g](https://github.com/ava-g)|
 |Ben| [@Xiaoyu-Ben-Wang](https://github.com/Xiaoyu-Ben-Wang)|
 |Celina|[@csheng2](https://github.com/csheng2)|
