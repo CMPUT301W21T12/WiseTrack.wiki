@@ -11,7 +11,7 @@ Welcome to the FAANG-GANG wiki!
 | Shaofeng Zhang  | [@Shao-Zhang](https://github.com/Shao-Zhang)           |
 
 
-[Project Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
+
 
 ***
 ### Problem: application to display experiments with crowd-sourced tests
@@ -64,4 +64,6 @@ Location:
 - Specify if Geo-location is required or not
 - Add geo-location
 - Warn about geo-location trials
-- display map of geo-locations (for experiments with geo-location enablaed)
+- display map of geo-locations (for experiments with geo-location enabled)
+
+[Project Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
