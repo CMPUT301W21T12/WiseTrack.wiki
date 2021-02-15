@@ -1,16 +1,8 @@
-1. Project Backlog (Meta)\
-Risk: High (Dont know what this is)\
-***
-
-Importance: High
-
-2. UML \
-Risk: Low (Dan & Ben are good)\
-Importance: High 
-
-3. Storyboard \
-Risk: Medium (lots of work)\
-Importance: High 
-
+| Priority | USER ID | Story | Rationale | Estimated Story Points | Status |
+| -------- |:-------:| -----:|---------- |:----------------------:| ------:|
+| col 3 is | right-al| $1600 |           |                        |        |
+| col 3 is | right-al| $1600 |           |                        |        |
+| col 3 is | right-al| $1600 |           |                        |        |
+| col 3 is | right-al| $1600 |           |                        |        |
 
 4. ...
