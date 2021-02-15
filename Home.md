@@ -1,7 +1,7 @@
 Welcome to the FAANG-GANG wiki!
 
 
-With the homies:
+With the members:
 Ava
 Ben 
 Celina
