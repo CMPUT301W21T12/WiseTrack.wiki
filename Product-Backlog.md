@@ -4,11 +4,11 @@ Importance: High\
 
 2. UML \
 Risk: Low (Dan & Ben are good)\
-Importance: High\
+Importance: High \
 
 3. Storyboard \
 Risk: Medium (lots of work)\
-Importance: High\
+Importance: High \
 
 
 4. ...
