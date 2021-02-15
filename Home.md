@@ -66,4 +66,4 @@ Location:
 - Warn about geo-location trials
 - display map of geo-locations (for experiments with geo-location enabled)
 
-[Project Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
+For more information: [Project Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
