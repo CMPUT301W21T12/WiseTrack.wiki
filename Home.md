@@ -30,17 +30,17 @@ Each experiment should have:
 Levels of access:
 - Owner
 - Experimenter
-- Regular Viewer?
 
 Functionalities:
-- Publish experiments
-- Unpublish experiments
-- End an experiment => results are left publicly available but no new results are added
-- Subscribe to an experiment
-- Execute trials and upload them to the experiment
-- Ignore experiment results
-- Display histograms
-- Display plots of trials over time
+- Owner: Publish experiments
+- Owner: Unpublish experiments
+- Owner: End an experiment => results are left publicly available but no new results are added
+- Owner/experimenter: Subscribe to an experiment
+- Owner: Execute trials and upload them to the experiment
+- Owner: Ignore experiment results
+- Owner/experimenter: Observe statistics
+- Owner/experimenter: Display histograms
+- Owner/experimenter: Display plots of trials over time
 
 - Ask questions about the experiment
 - Reply to Questions
