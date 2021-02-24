@@ -1,6 +1,6 @@
 Storyboard is via Figma.
 
-[Storyboard Link ](https://www.figma.com/files/project/24259297/Project2-user-interface-mockups)
+[Storyboard Link ](https://www.figma.com/file/I2tKLXuduHdnyTp9wdYRSS/Draft-1-NEW?node-id=14%3A0)
 
 
 Basics: \
