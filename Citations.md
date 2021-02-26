@@ -14,4 +14,5 @@ Authors:
 * Khang Vuong [@kdvuong](https://github.com/kdvuong)
 * Qi Zuo [@Kii-26](https://github.com/Kii-26)
 * Ze Hui Ping [@zhpeng811](https://github.com/zhpeng811)
+
 Source: <https://github.com/CMPUT301F20T21/Book_Friends/wiki/Product-Backlog>
