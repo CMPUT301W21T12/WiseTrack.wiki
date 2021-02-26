@@ -7,6 +7,3 @@
 
 ### Appendix
 * [Citations](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/Citations)
-
-
-*Created using Figma
