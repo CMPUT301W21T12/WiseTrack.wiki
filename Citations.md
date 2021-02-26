@@ -13,4 +13,5 @@ Authors:
 * Meilin Lyu [Meilin-Lyu](https://github.com/Meilin-Lyu)
 * [kdvuong](https://github.com/kdvuong)
 * [Kii-26](https://github.com/Kii-26)
+
 Source: <https://github.com/CMPUT301F20T21/Book_Friends/wiki/Product-Backlog>
