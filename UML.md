@@ -1,2 +1,2 @@
-
-[UML Draft](https://app.diagrams.net/#G16qZ2gZNZGdilpPvVveeazWz6T6dEkczW)
+UML as found in doc/uml/
+![work-in-progress UML for our project ](https://github.com/CMPUT301W21T12/FAANG-GANG/blob/master/doc/uml/initialUML.png)
