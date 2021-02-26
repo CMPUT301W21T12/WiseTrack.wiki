@@ -3,7 +3,9 @@ Commissioned image drawn by Matthew Bui \[[@buiiso](https://www.instagram.com/bu
 
 ### Backlog Format
 Project backlog formatting inspired by CMPUT 301 Fall 2020 Team 21
+
 Date: Nov 28, 2020
+
 Authors:
 * Ze Hui Peng [zhpeng811](https://github.com/zhpeng811)
 * Lucas Zeng [c25vdw](https://github.com/c25vdw)
