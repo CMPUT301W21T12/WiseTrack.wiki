@@ -1,7 +1,7 @@
-### Team Logo
+## Team Logo
 Commissioned image drawn by Matthew Bui \[[@buiiso](https://www.instagram.com/buiiso/)\] with full permission given.
 
-### Backlog Format
+## Backlog Format
 Project backlog formatting inspired by CMPUT 301 Fall 2020 Team 21
 
 Date: Nov 28, 2020
