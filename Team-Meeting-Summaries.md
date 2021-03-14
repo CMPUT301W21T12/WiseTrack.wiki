@@ -7,6 +7,7 @@ Recovering from midterm
 ## Team Meeting - 03/06
 Attendees: Ava, Ben, Celina, Dan, Shao
 
+### What Was Completed
 Ben:
 * Worked on comments
 * Created skeleton code
@@ -45,53 +46,53 @@ TA Feedback:
 
 ### What Was Completed
 Ben:
-Built off of Dan’s experiment view
-Added on the functionality of clicking on the recyclerview item
-Display user’s own experiments
-Subscribe
+* Built off of Dan’s experiment view
+* Added on the functionality of clicking on the recyclerview item
+* Display user’s own experiments
+* Subscribe
 
 Dan:
-Github actions for testing (running tests)
-Searching functionality
-Built foundation for Experiment Views (used in search and displaying my experiments)
+* Github actions for testing (running tests)
+* Searching functionality
+* Built foundation for Experiment Views (used in search and displaying my experiments)
 
 Ava:
-Worked on experiment’s floating hamburger
+* Worked on experiment’s floating hamburger
 
 Josep:
-Skeleton code for statistics
+* Skeleton code for statistics
 
 Celina:
-Finished publish experiments activities
+* Finished publish experiments activities
 
 Shao:
-Did the edit profile activity. Not complete yet
-Did User creation
-optimized it
+* Did the edit profile activity. Not complete yet
+* Did User creation
+* optimized it
 
 
 ### Next Plans
 Ben:
-Will work on comment GUI, server stuff for comments
+* Will work on comment GUI, server stuff for comments
 
 Dan:
-Looking into google maps API
+* Looking into google maps API
 
 Ava:
-Will finish the UI for the experiment details (floating hamburger)
-Will finish the upload trials functionality
+* Will finish the UI for the experiment details (floating hamburger)
+* Will finish the upload trials functionality
 
 Josep:
-Will make the statistics report by Tuesday
+* Will make the statistics report by Tuesday
 
 Celina:
-Write unit tests for publish experiments activity
-Create Javadoc for publish experiments activity
-PublicExperimentActivity4:
-Make a manager class to publish the experiment
+* Write unit tests for publish experiments activity
+* Create Javadoc for publish experiments activity
+* PublicExperimentActivity4:
+* Make a manager class to publish the experiment
 
 Shao:
-Will finish edit user profile activity
+* Will finish edit user profile activity
 
 Total number of UIs on the storyboard:
 49
