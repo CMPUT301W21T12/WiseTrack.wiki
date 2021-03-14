@@ -43,6 +43,7 @@ TA Feedback:
 * Fix storyboard mockup descriptions.
 
 ## Team Meeting - 03/13
+Attendees: Ava, Ben, Celina, Dan, Josep, Shao
 
 ### What Was Completed
 Ben:
