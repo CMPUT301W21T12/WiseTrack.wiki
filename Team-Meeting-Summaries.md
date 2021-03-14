@@ -1,4 +1,5 @@
-# Week of 03/02 to 03/09
+### Weekly TA meetings are on Tuesday. Weekly team meetings are on Saturday.
+# Week of 03/02 to 03/08
 
 ## TA Meeting - 03/02
 Recovering from midterm
@@ -33,6 +34,69 @@ Ava:
 * Start working on unpublish experiment fragment
 * Will work on executing trials and uploading to the experiment
 
-# Week of 03/09 to 03/16
+# Week of 03/09 to 03/15
 
-# Week of 03/02 to 03/19
+## TA Meeting - 03/09
+TA Feedback:
+* Javadocs for non-obvious functions.
+* Fix storyboard mockup descriptions.
+
+## Team Meeting - 03/13
+
+### What Was Completed
+Ben:
+Built off of Dan’s experiment view
+Added on the functionality of clicking on the recyclerview item
+Display user’s own experiments
+Subscribe
+
+Dan:
+Github actions for testing (running tests)
+Searching functionality
+Built foundation for Experiment Views (used in search and displaying my experiments)
+
+Ava:
+Worked on experiment’s floating hamburger
+
+Josep:
+Skeleton code for statistics
+
+Celina:
+Finished publish experiments activities
+
+Shao:
+Did the edit profile activity. Not complete yet
+Did User creation
+optimized it
+
+
+### Next Plans
+Ben:
+Will work on comment GUI, server stuff for comments
+
+Dan:
+Looking into google maps API
+
+Ava:
+Will finish the UI for the experiment details (floating hamburger)
+Will finish the upload trials functionality
+
+Josep:
+Will make the statistics report by Tuesday
+
+Celina:
+Write unit tests for publish experiments activity
+Create Javadoc for publish experiments activity
+PublicExperimentActivity4:
+Make a manager class to publish the experiment
+
+Shao:
+Will finish edit user profile activity
+
+Total number of UIs on the storyboard:
+49
+
+Finished:
+16?
+
+# Week of 03/16 to 03/19
