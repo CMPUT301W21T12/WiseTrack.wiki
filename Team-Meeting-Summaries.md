@@ -1,60 +1,59 @@
-### Weekly TA meetings are on Tuesday. Weekly team meetings are on Saturday.
-# Week of 03/02 to 03/08
+### Weekly TA meetings are on Tuesday. Weekly team meetings occur immediately after TA Meetings and on Saturdays.
 
-## TA Meeting - 03/02
-Recovering from midterm
+# Week of 03/16 to 03/19
 
-## Team Meeting - 03/06
-Attendees: Ava, Ben, Celina, Dan, Shao
+## TA Meeting - 03/16
 
-### What Was Completed
-Ben:
-* Worked on comments
-* Created skeleton code
-* Questions and replies
-* Will look into Firestore for how to connect comments to FireStore
+### Celebrate
+* TA likes the progress made on user stories so far.
+* Our UI matches our storyboard.
+* Majority of functionality is completed.
 
-Dan:
-* Figured how RecyclerView works
-* Showing list of experiments, use for displaying search activity
+### What was Completed
+* Profile Editing: [Issue #13 US 04.02.01](https://github.com/CMPUT301W21T12/FAANG-GANG/issues/13)
+* Browse Experiment Questions/Replies: [Issue #27 US 02.03.01](https://github.com/CMPUT301W21T12/FAANG-GANG/issues/27)
+* Reply to Questions: [Issue #26 US 02.02.01](https://github.com/CMPUT301W21T12/FAANG-GANG/issues/26)
+* Specify Geolocation Requirement: [Issue #20 US 06.01.01](https://github.com/CMPUT301W21T12/FAANG-GANG/issues/20)
 
-Celina:
-* Started up firebase
-* Connected firebase to gradle
-* PublishExperiment fragment
-* Currently publish is a onCreateDialog
-* Will look into how to have more than one activity in Java. Change publishing to an activity instead of dialog
+### What to Discuss
+* Refinement of our Sprint meetings and discussion
 
-Shao:
-* Worked on creating a user
-* Created User class
-* Created user layout fragment
-* Figuring out how to transfer profile
+### Goals (by March 19, 2021)
+* Finish unit tests.
+* Finish intent testing for new UIs.
+    * User Profile.
+    * Publish Experiment.
+    * Search Experiment.
+    * Floating Hamburger Menu.
+* Finish Trial Functionality.
+* Finish Statistic Report Functionality.
+* Even out contributions.
 
-Ava:
-* Start working on unpublish experiment fragment
-* Will work on executing trials and uploading to the experiment
+### Things we can improve on
+* Reviewing the full pull request before merging.
+* Communicate better on pull requests.
+
 
 # Week of 03/09 to 03/15
 
-## TA Meeting - 03/09
-TA Feedback:
-* Javadocs for non-obvious functions.
-* Fix storyboard mockup descriptions.
-
 ## Team Meeting - 03/13
-Attendees: Ava, Ben, Celina, Dan, Josep, Shao
+### Attendees
+✔️ Ava<br>
+✔️ Ben<br>
+✔️ Celina<br>
+✔️ Dan<br>
+✔️ Joseph<br>
 
 ### What Was Completed
 Ben:
 * Built off of Dan’s experiment view
-* Added on the functionality of clicking on the recyclerview item
+* Added on the functionality of clicking on the experiment recyclerview item
 * Display user’s own experiments
 * Subscribe
 
 Dan:
 * Github actions for testing (running tests)
-* Searching functionality
+* Experiment Searching: [Issue #18 US 05.02.01](https://github.com/CMPUT301W21T12/FAANG-GANG/issues/18)
 * Built foundation for Experiment Views (used in search and displaying my experiments)
 
 Ava:
@@ -64,7 +63,7 @@ Josep:
 * Skeleton code for statistics
 
 Celina:
-* Finished publish experiments activities
+* Publish Experiments: [Issue #4 US 01.01.01](https://github.com/CMPUT301W21T12/FAANG-GANG/issues/4)
 
 Shao:
 * Did the edit profile activity. Not complete yet
@@ -95,10 +94,49 @@ Celina:
 Shao:
 * Will finish edit user profile activity
 
-Total number of UIs on the storyboard:
-49
 
-Finished:
-16?
+## TA Meeting - 03/09
 
-# Week of 03/16 to 03/19
+### TA Feedback
+* Javadocs are necessary for non-obvious functions.
+* Fix storyboard mockup descriptions.
+
+# Week of 03/02 to 03/08
+## Team Meeting - 03/06
+### Attendees
+✔️ Ava<br>
+✔️ Ben<br>
+✔️ Celina<br>
+✔️ Dan<br>
+✔️ Joseph<br>
+
+### What Was Completed
+Ben:
+* Worked on comments
+* Created skeleton code
+* Questions and replies
+* Will look into Firestore for how to connect comments to FireStore
+
+Dan:
+* Figured how RecyclerView works
+* Showing list of experiments, use for displaying search activity
+
+Celina:
+* Started up firebase
+* Connected firebase to gradle
+* PublishExperiment fragment
+* Currently publish is a onCreateDialog
+* Will look into how to have more than one activity in Java. Change publishing to an activity instead of dialog
+
+Shao:
+* Worked on creating a user
+* Created User class
+* Created user layout fragment
+* Figuring out how to transfer profile
+
+Ava:
+* Start working on unpublish experiment fragment
+* Will work on executing trials and uploading to the experiment
+
+## TA Meeting - 03/02
+Recovering from midterm :(
