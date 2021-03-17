@@ -123,5 +123,5 @@ Goals (by March 19 2021):
 * Even out our contributions
 
 Things we should do differently:
-*Comment on pull requests 
-*Review the pull requests before merging
+* Comment on pull requests 
+* Review the pull requests before merging
