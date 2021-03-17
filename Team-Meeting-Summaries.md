@@ -102,3 +102,26 @@ Finished:
 16?
 
 # Week of 03/16 to 03/19
+Celebrate: 
+*TA likes our progress thus far 
+*Our UI matches how our storyboard looks (ie, got the owl image on the main menu and black theme)
+*Majority of the basic functions done
+*We have a nice main menu display and a floating menu that displays upon clicking the floating hamburger for an experiment
+
+What to discuss:
+*Refinement of our sprint meetings and discussion 
+
+Goals (by March 19 2021):
+*Finish unit tests for Experiment
+*Finish some of the Intent tests for the new UIs
+*User profile
+*Publish Experiment
+*Search Experiment
+*Floating hamburger?
+*Finish trial functionality
+*Finish Statistic Report Functionality (add unit tests and intent tests) 
+*Even out our contributions
+
+Things we should do differently:
+*Comment on pull requests 
+*Review the pull requests before merging
