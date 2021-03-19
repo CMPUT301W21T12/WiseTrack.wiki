@@ -1,9 +1,9 @@
 | Priority | USER ID | Story | Rationale | Estimated Story Points |Risk Level| Status | Contributors |
-| -------- |:-------:| :-----|---------- | :--------------------: |----------| -----: | :----------: |
-| 1 | 01.01.01 |As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.| Main Functionality of the app needed for the rest of the implements to work   |           5            | medium |   Finished     | csheng2 |
+| -------- |:-------:| :-----|---------- | :--------------------: |:--------:| :----: | :----------: |
+| 1 | 01.01.01 |As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.| Main Functionality of the app needed for the rest of the implements to work   |           5            | medium |   Finished | csheng2 |
 | 1 | 01.05.01 |  As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. |  Fundamental for the use of the application   |  5             |    medium     |    Finished    | yguo12 |
 | 2 | 04.01.01| As an owner or experimenter, I want a profile with a unique username and my contact information. | Fundamental features for profiles of a user |     4   | medium |     Finished   | szhang2 |
-| 2 | 01.03.01 |  As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added. |   Ending experiments is required to finalize results. |  3   | low |Unfinished      |
+| 2 | 01.03.01 |  As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added. |   Ending experiments is required to finalize results. |  3   | low |Unfinished|
 | 3 | 01.02.01 |  As an owner, I want to unpublish an experiment. |  Not an immediate necessity for the function of the app.      | 2 |  low  |  Unfinished   |
 | 3 | 01.06.01 |  As an owner or experimenter, I want to see histograms of the results of trials. |  extra statistical functionality not necessary for main function of the app    |    3      | medium  |      Unfinished  |
 | 3 | 01.07.01 |  As an owner or experimenter, I want to see plots of the results of trials over time. |  extra statistical functionality not necessary for main function of the app      |         3         | medium    |     Unfinished   |
