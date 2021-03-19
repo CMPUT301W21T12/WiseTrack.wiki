@@ -1,5 +1,5 @@
 | Priority | USER ID | Story | Rationale | Estimated Story Points |Risk Level| Status | Contributors |
-| -------- |:-------:| :-----|---------- | :--------------------: |----------| -----: | ------------ |
+| -------- |:-------:| :-----|---------- | :--------------------: |----------| -----: | :----------: |
 | 1 | 01.01.01 |As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.| Main Functionality of the app needed for the rest of the implements to work   |           5            | medium |   Finished     | csheng2 |
 | 1 | 01.05.01 |  As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. |  Fundamental for the use of the application   |  5             |    medium     |    Finished    | yguo12 |
 | 2 | 04.01.01| As an owner or experimenter, I want a profile with a unique username and my contact information. | Fundamental features for profiles of a user |     4   | medium |     Finished   | szhang2 |
