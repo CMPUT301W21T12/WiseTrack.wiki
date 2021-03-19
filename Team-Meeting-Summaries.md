@@ -8,6 +8,7 @@
 * TA likes the progress made on user stories so far.
 * Our UI matches our storyboard.
 * Majority of functionality is completed.
+* We have a nice main menu display and a floating menu that displays upon clicking the floating hamburger for an experiment
 
 ### What was Completed
 * Profile Editing: [Issue #13 US 04.02.01](https://github.com/CMPUT301W21T12/FAANG-GANG/issues/13)
