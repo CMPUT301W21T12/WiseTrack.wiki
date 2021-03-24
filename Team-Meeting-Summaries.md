@@ -1,5 +1,10 @@
 ### Weekly TA meetings are on Tuesday. Weekly team meetings occur immediately after TA Meetings and on Saturdays.
 
+# Week of 3/23 to 3/26
+
+## Ta Meeting - 3/23 
+* Discussing final demo timing
+
 # Week of 03/16 to 03/19
 
 ## TA Meeting - 03/16
