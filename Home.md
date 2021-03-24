@@ -36,7 +36,7 @@ Functionalities:
 - Owner: Unpublish experiments
 - Owner: End an experiment => results are left publicly available but no new results are added
 - Owner/experimenter: Subscribe to an experiment
-- Owner: Execute trials and upload them to the experiment
+- Owner/experimenter: Execute trials and upload them to the experiment
 - Owner: Ignore experiment results
 - Owner/experimenter: Observe statistics
 - Owner/experimenter: Display histograms
