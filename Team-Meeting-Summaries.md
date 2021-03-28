@@ -11,7 +11,7 @@
 ✔️ Dan<br>
 ✔️ Joseph<br>
 
-## What was completed 
+### What was completed 
 ### Ben: 
  * Made usernames clickable so you can see other profiles and their contact
  * Successfully made camera app
@@ -23,7 +23,7 @@
 ### Ava
  * Worked on limiting permissions for owner/experimenter for the floating menu 
 
-## What to discuss 
+### What to discuss 
 ### Ben: 
  * Work on QR code/barcode scanning
 
