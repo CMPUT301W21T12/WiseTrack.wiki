@@ -12,38 +12,38 @@
 ✔️ Joseph<br>
 
 ## What was completed 
-# Ben: 
+### Ben: 
  * Made usernames clickable so you can see other profiles and their contact
  * Successfully made camera app
 
-# Dan:
+### Dan:
  * Added osmdroid for mapping (avoid billing with google api)
  * New Activity: Opens map and centers on user location.
 
-# Ava
+### Ava
  * Worked on limiting permissions for owner/experimenter for the floating menu 
 
 ## What to discuss 
-# Ben: 
+### Ben: 
  * Work on QR code/barcode scanning
 
-# Dan:
+### Dan:
  * Will add geolocation to experiments
 
-# Ava:
+### Ava:
  * Fix Trials
  * QR code generation
 
-# Joseph: 
+### Joseph: 
  * Fix Statistics bug for report menu 
  * Will add graph view and plot over time functionality 
 
-# Shao: 
+### Shao: 
  * Username generation 
  * Clean up UI
  * Add unit tests 
 
-# Celina: 
+### Celina: 
  * Add unpublish experiment functionality. 
  * Allow owner to be able to ignore experimenter results.
 
