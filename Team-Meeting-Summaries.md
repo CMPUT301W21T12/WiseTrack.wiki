@@ -16,12 +16,14 @@ Ben:
   * Generating QR Codes (good for count and binomial)
   * Scanning QR Codes (good for count, binomial, non-neg)
   * Camera Permissions
+
 Dan:
   * App logs location
   * Asked for location on main menu
 
 Ava:
   * Refactored Trial Class and fixed trial description, counts for binomial
+
 Celina:
   * Added “published” field to Experiment class and firebase
   * Added unpublish fragment
@@ -39,17 +41,22 @@ Joseph:
 Ben: 
  * Generate QR for non-neg
  * Register Barcode 
+
 Dan: 
  * Work on maps functionality
  * Will help out others 
+
 Ava: 
  * View trial list + ignoring user results
+
 Celina: 
  * Working on ignoring certain experiment results
  * Need to fix not displaying unpublished experiments when searching
  * Update storyboard
+
 Joseph:
  * Working on getting trial info for statistics.
+
 Shao:
  * Fixing and refactoring it.
 
