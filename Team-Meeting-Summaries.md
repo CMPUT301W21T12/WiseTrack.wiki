@@ -1,5 +1,60 @@
 ### Weekly TA meetings are on Tuesday. Weekly team meetings occur immediately after TA Meetings and on Saturdays.
 
+# Week of 3/30 to 4/04
+
+## Team Meeting 3/30
+### Attendees 
+✔️ Shao<br>
+✔️ Ava<br>
+✔️ Ben<br>
+✔️ Celina<br>
+✔️ Dan<br>
+✔️ Joseph<br>
+
+### What was completed 
+Ben:
+  * Generating QR Codes (good for count and binomial)
+  * Scanning QR Codes (good for count, binomial, non-neg)
+  * Camera Permissions
+Dan:
+  * App logs location
+  * Asked for location on main menu
+
+Ava:
+  * Refactored Trial Class and fixed trial description, counts for binomial
+Celina:
+  * Added “published” field to Experiment class and firebase
+  * Added unpublish fragment
+
+Shao:
+  * Fixed whitespace bug in username
+  * Added username character restriction
+  * Moved getusernameID into view profile
+
+Joseph:
+  * Added max/min for stat report
+  * Bar graph and plot display
+
+### What will we do 
+Ben: 
+ * Generate QR for non-neg
+ * Register Barcode 
+Dan: 
+ * Work on maps functionality
+ * Will help out others 
+Ava: 
+ * View trial list + ignoring user results
+Celina: 
+ * Working on ignoring certain experiment results
+ * Need to fix not displaying unpublished experiments when searching
+ * Update storyboard
+Joseph:
+ * Working on getting trial info for statistics.
+Shao:
+ * Fixing and refactoring it.
+
+
+
 # Week of 3/23 to 3/26
 
 ## Team Meeting 3/27
