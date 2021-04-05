@@ -15,3 +15,7 @@ Authors:
 * Ze Hui Ping [@zhpeng811](https://github.com/zhpeng811)
 
 Source: <https://github.com/CMPUT301F20T21/Book_Friends/wiki/Product-Backlog>
+
+
+## Histogram and Plot over Time Library 
+Source: <https://github.com/jjoe64/GraphView/wiki/Documentation> 
