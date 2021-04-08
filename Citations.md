@@ -18,9 +18,13 @@ Source: <https://github.com/CMPUT301F20T21/Book_Friends/wiki/Product-Backlog>
 
 
 ## Histogram and Plot over Time Library 
+
 Source: <https://github.com/jjoe64/GraphView/wiki/Documentation> 
+
 License: [Apache 2.0](https://github.com/jjoe64/GraphView/blob/master/license.txt)
 
 ## Camera Access and QR Scanning Library
+
 Source: <https://github.com/yuriy-budiyev/code-scanner>
+
 License: [MIT](https://github.com/yuriy-budiyev/code-scanner/blob/master/LICENSE)
