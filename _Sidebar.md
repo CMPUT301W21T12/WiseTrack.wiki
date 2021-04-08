@@ -11,5 +11,11 @@
 * [Product Backlog Updated](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/Product-Backlog)
 * [Storyboard Updated](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/Storyboard#project-part-3-storyboard)
 * [UML Updated](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/UML#project-part-3-uml)
+
+### Project Part 4 (Final)
+* [Sprint Meeting Summary](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/Team-Meeting-Summaries)
+* [Product Backlog Updated](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/Product-Backlog)
+* [Storyboard Updated](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/Storyboard#project-part-3-storyboard)
+* [UML Updated](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/UML#project-part-3-uml)
 ### Appendix
 * [Citations](https://github.com/CMPUT301W21T12/FAANG-GANG/wiki/Citations)
