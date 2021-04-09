@@ -1,5 +1,5 @@
 # Project Part 4 Final UML
-[![Project Part 4 UML Diagram ](https://github.com/CMPUT301W21T12/FAANG-GANG/blob/master/doc/uml/part4UML.png?raw=true)]
+[![Project Part 4 UML Diagram ](https://github.com/CMPUT301W21T12/FAANG-GANG/blob/master/doc/uml/part4UML.png?raw=true)](https://github.com/CMPUT301W21T12/FAANG-GANG/blob/master/doc/uml/part4UML.png?raw=true)
 
 # Project Part 3 UML
 [![Project Part 3 UML Diagram ](https://github.com/CMPUT301W21T12/FAANG-GANG/blob/master/doc/uml/part3UML.png?raw=true)](https://github.com/CMPUT301W21T12/FAANG-GANG/blob/master/doc/uml/part3UML.png?raw=true)
