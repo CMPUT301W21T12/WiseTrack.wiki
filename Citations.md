@@ -28,3 +28,5 @@ License: [Apache 2.0](https://github.com/jjoe64/GraphView/blob/master/license.tx
 Source: <https://github.com/yuriy-budiyev/code-scanner>
 
 License: [MIT](https://github.com/yuriy-budiyev/code-scanner/blob/master/LICENSE)
+
+Source: Alexander Farber, <https://stackoverflow.com/a/30529128>
