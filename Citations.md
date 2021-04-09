@@ -25,8 +25,12 @@ License: [Apache 2.0](https://github.com/jjoe64/GraphView/blob/master/license.tx
 
 ## Camera Access and QR Scanning Library
 
-Source: <https://github.com/yuriy-budiyev/code-scanner>
+Source: code-scanner by Yuriy Budiyev, <https://github.com/yuriy-budiyev/code-scanner>
+
+Date: Dec 6, 2018
 
 License: [MIT](https://github.com/yuriy-budiyev/code-scanner/blob/master/LICENSE)
+
+***
 
 Source: Alexander Farber, <https://stackoverflow.com/a/30529128>
